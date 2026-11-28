@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "esscodes",
+  "version": "${version}",
+  "name": "Ess Codes",
+  "description": "Finds new codes, tests them in-game, posts the working ones to Discord. Includes balance and combo trackers.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.esscodes.EssCodesClient"]
+  },
+  "mixins": ["esscodes.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
